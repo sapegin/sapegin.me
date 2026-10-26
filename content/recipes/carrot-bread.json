@@ -10,13 +10,16 @@
     "sweet-bread",
     "winter"
   ],
-  "ingredients": "- 270 g all-purpose flour\n- 6 g ground cinnamon\n- 3 g ground nutmeg\n- 7 g baking powder\n- 100 g sugar\n- 100 g brown sugar\n- 200 g sunflower oil\n- 3 eggs\n- 220 g carrots\n  *about 3 medium ones*",
-  "steps": "1. Warm up the oven to 160˚C.\n2. In a medium bowl, mix all dry ingredients: 270 g flour, 6 g ground cinnamon, 3 g ground nutmeg, and 7 g baking powder, using a whisk.\n3. In a big mixer bowl, mix 200 g sunflower oil, 100 g sugar and 100 g sugar using a mixer for at least 3–4 min.\n4. Mix in eggs, one by one.\n5. Mix in dry ingredients.\n6. Mix in carrots.\n7. Pour batter into a baking form.\n8. Bake for 35–65 min.",
-  "keywords": [],
+  "description": "Carrot-cake flavor as a plain quick loaf. Less fuss, no frosting (though it would never harm), still delicious and a great addition for your morning coffee.",
+  "ingredients": "- 270 g all-purpose flour\n- 200 g brown sugar\n- 6 g ground cinnamon\n- 3 g ground nutmeg\n- 7 g baking powder\n- 2 g salt\n- 200 g sunflower oil\n- 3 eggs\n- 220 g carrots *(about 3 medium ones)*",
+  "steps": "1. Warm up the oven to 160°C.\n2. Peel and grate the carrots on the large holes of a box grater.\n3. Butter the baking form.\n4. In a medium bowl, mix all dry ingredients: 270 g flour, 200 g brown sugar, 6 g ground cinnamon, 3 g ground nutmeg, and 7 g baking powder, and 2 g salt using a whisk.\n5. In a big mixer bowl, mix 200 g sunflower oil, and  using a mixer for at least 3–4 min.\n6. Mix in eggs, one by one.\n7. Mix in dry ingredients.\n8. Mix in carrots.\n9. Pour batter into a baking form.\n10. Bake for 35–65 min, until a toothpick comes out dry.\n11. Let the bread cool, and remove it from the baking form.",
+  "keywords": [
+    "Морковный хлеб"
+  ],
   "notes": "Make sure carrots aren’t wet, otherwise, squeeze them to remove moisture.",
   "overnight": false,
-  "time": "90 min",
-  "tools": "* mixer\n* oven\n* 21×10 cm baking form",
+  "time": "1.5 hours",
+  "tools": "* box grater\n* mixer\n* oven\n* 21×10 cm baking form",
   "yields": "1 loaf",
   "usedBy": [],
   "width": 2048,

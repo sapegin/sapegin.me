@@ -10,19 +10,16 @@
     "sauces",
     "spicy"
   ],
-  "description": "This sauce is one of Margarita’s favorites because it reminds her of her grandma’s way of eating always spicy.\n\nIt’s very simple to cook, lives forever in the fridge, and has the power to enhance the taste of almost any dish.\n\nJust be careful of the amount you add when eating — the level of spiciness is true Mexican!",
-  "ingredients": "- 8-10 chiles de árbol\n- 2-3 cloves garlic\n- salt",
-  "steps": "1. Remove the roots of the chiles.\n2. Soak the chiles in water (add just enough water to cover the chiles) for 2-3 hours.\n3. Peel the garlic.\n4. Put into a blender the chiles, garlic, salt, and about half of the chile water. Mix until all the ingredients are incorporated.\n5. Add more chile water if the sauce is too thick.\n6. Add more salt if needed.\n7. Optionally, pass the sauce through a strainer to remove the seeds and larger pieces of chiles.",
+  "description": "This sauce is one of Margarita’s favorites because it reminds her of her grandma’s way of eating always spicy.\n\nIt’s not difficult to cook, lives forever in the fridge, and has the power to enhance the taste of almost any dish.\n\nJust be careful of the amount you add when eating — the level of spiciness is true Mexican!",
+  "ingredients": "- 8–10 chiles de árbol\n- 2–3 cloves garlic\n- salt",
+  "steps": "1. Remove the cores of the chiles.\n2. Soak the chiles in water (add just enough water to cover the chiles) for 2–3 hours.\n3. Peel the garlic.\n4. In a blender, combine the chiles, garlic, salt, and about half of the chile soaking water; blend until smooth.\n5. Add more chile water if the sauce is too thick.\n6. Add more salt if needed.\n7. Optionally, pass the sauce through a strainer to remove the seeds and larger pieces of chiles.",
   "keywords": [],
-  "notes": "If you don’t have time to soak the chiles, cook them in water for 10-15 minutes, and let them rest for about 30 minutes.\n\nTo make the sauce spicier, add 2-3 morita chiles or 1-2 teaspoons of vinegar.",
+  "notes": "If you don’t have time to soak the chiles, cook them in water for 10-15 min, and let them rest for about 30 min.\n\nTo make the sauce spicier, add 2–3 morita chiles or 1–2 teaspoons of vinegar.",
   "overnight": false,
   "time": "10 min",
   "tools": "* blender",
   "yields": "200 ml",
-  "usedBy": [
-    "pozole",
-    "tacos-dorados"
-  ],
+  "usedBy": [],
   "width": 2048,
   "height": 1329,
   "color": "#182828"

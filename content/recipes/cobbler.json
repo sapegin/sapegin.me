@@ -1,21 +1,22 @@
 {
   "slug": "cobbler",
   "createdAt": "2024-06-30",
-  "title": "Blueberry cobbler",
+  "title": "Cobbler",
   "tags": [
     "american-cuisine",
     "baking",
     "desserts",
     "summer"
   ],
-  "description": "This is perfect summer dessert. It’s easy and quick to make, and fresh berries are its main ingredient. It can also be a good option for travel because it doesn’t need many ingredients or tools. It’s the best if you cook in the evening and eat for breakfast the next morning, with some [Café de olla](/recipes/cafe-de-olla/).",
-  "ingredients": "- 500-700 g blueberries\n- 75 g brown sugar\n- 100 g all-purpose flour\n- 100 g spelt flour\n- 30 g almond flour\n- 140 g butter\n  *cold*",
-  "steps": "1. In a baking form, mix berries with two tablespoons of sugar (about 25 g), and leave for about 30 minutes.\n2. Preheat oven to 200°C.\n3. In a wide-but-not-so-tall bowl, mix dry ingredients: 100 g all-purpose flour, 100 g spelt flour, 30 g almond flour, and the remaining 50 g sugar.\n4. Mix in the butter with your hand until all butter is absorbed and there’s almost no dry flour left.\n5. Take the dough by a handful, squeeze it to compress, and spread on top of the berries as small crumbs.\n6. Bake for 25–30 minutes, until golden-brown.",
-  "keywords": [],
-  "notes": "Try it with different berries, or add other berries to the blueberries. A mix of blueberries, blackberries, and strawberries works very, very well…",
+  "description": "This is a perfect summer dessert. It’s easy and quick to make, and fresh berries are its main ingredient. It can also be a good option for travel because it doesn’t need any fancy tools and just a few ingredients. It’s the best when cooked in the evening and eaten for breakfast the next morning, with some Café de olla.\n\nMake it with whatever fresh berries you can buy on discount — blueberries, blackberries, strawberries — or a mix.",
+  "ingredients": "- 500–700 g berries\n- 75 g brown sugar\n- 100 g all-purpose flour\n- 100 g spelt flour\n- 30 g almond flour\n- 140 g butter *(cold)*",
+  "steps": "1. In a 25×20 cm baking form, mix berries with 2 tablespoons brown sugar (about 25 g), and leave for about 30 min.\n2. Preheat oven to 200°C.\n3. In a wide flat-bottom bowl, mix dry ingredients: 100 g all-purpose flour, 100 g spelt flour, 30 g almond flour, and the remaining ~50 g brown sugar.\n4. Mix in the butter with your hands until all butter is absorbed and there’s almost no dry flour left.\n5. Take the dough by a handful, squeeze it to compress, and spread on top of the berries as small crumbs.\n6. Bake for 25–30 min, until golden brown.",
+  "keywords": [
+    "Коблер"
+  ],
   "overnight": false,
-  "time": "50 min",
-  "tools": "* oven\n* 25x20 cm baking form",
+  "time": "1 hour",
+  "tools": "* oven\n* 25×20 cm baking form",
   "yields": "6 portions",
   "usedBy": [],
   "width": 2048,

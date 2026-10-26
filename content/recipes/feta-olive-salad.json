@@ -10,9 +10,9 @@
     "spring",
     "summer"
   ],
-  "description": "This super simple salad works great with [roasted chicken and potatoes](/recipes/air-fried-chicken-wings/)…",
-  "ingredients": "- Feta cheese\n- olives\n  *mix of green and black*\n- olive oil\n- cumin seeds\n- coriander seeds\n- fennel seeds",
-  "steps": "1. Cut the Feta cheese into 2 cm cubes.\n2. In a bowl, add the feta cheese, olives, and a bit of olive oil.\n3. Grind the cumin, coriander, and fennel seeds into the salad.\n4. Thoroughly mix everything.",
+  "description": "This super simple salad works great with [roasted chicken](/recipes/air-fried-chicken-wings/) and [potatoes](/recipes/roasted-potatoes/).",
+  "ingredients": "- Feta cheese\n- olives *(mix of green and black)*\n- olive oil\n- cumin seeds\n- coriander seeds\n- fennel seeds",
+  "steps": "1. Cut the Feta cheese into 2 cm cubes.\n2. In a bowl, add the feta cheese, olives, and a bit of olive oil.\n3. Crush the cumin, coriander, and fennel seeds, add them to the salad.\n4. Thoroughly mix everything.",
   "keywords": [],
   "overnight": false,
   "time": "10 min",
